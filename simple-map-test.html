@@ -30,7 +30,7 @@
                     zoom: 4
                 });
                 
-                document.getElementById('status').innerHTML = '<p style="color: green;">✓ Map created successfully!</p>';
+                document.getElementById('status').innerHTML = '<p style="color: #9DC183;">✓ Map created successfully!</p>';
             } catch (e) {
                 document.getElementById('status').innerHTML = '<p style="color: red;">✗ Error creating map: ' + e.message + '</p>';
                 console.error('Map initialization error:', e);
