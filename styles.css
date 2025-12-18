@@ -51,7 +51,7 @@ select {
 }
 
 button {
-    background-color: #3498db;
+    background-color: #9DC183;
     color: white;
     cursor: pointer;
     border: none;
@@ -59,7 +59,7 @@ button {
 }
 
 button:hover {
-    background-color: #2980b9;
+    background-color: #8BB070;
 }
 
 #map {
@@ -107,7 +107,7 @@ button:hover {
 }
 
 #points-list li:hover {
-    color: #3498db;
+    color: #9DC183;
 }
 
 /* API Error Styling */
@@ -143,7 +143,7 @@ button:hover {
 }
 
 .api-help a {
-    color: #3498db;
+    color: #9DC183;
     text-decoration: none;
 }
 
@@ -156,7 +156,7 @@ button:hover {
     display: flex;
     align-items: center;
     gap: 8px;
-    background-color: #4CAF50;
+    background-color: #9DC183;
     color: white;
     padding: 10px 15px;
     border: none;
@@ -168,7 +168,7 @@ button:hover {
 }
 
 .action-button:hover {
-    background-color: #45a049;
+    background-color: #8BB070;
 }
 
 .action-button svg {
@@ -198,7 +198,7 @@ button:hover {
 
 #directions-link {
     word-break: break-all;
-    color: #3498db;
+    color: #9DC183;
 }
 
 /* Route Comparison Styling */
@@ -225,8 +225,8 @@ button:hover {
 }
 
 .comparison-summary {
-    background-color: #edf7ed;
-    border-left: 4px solid #4CAF50;
+    background-color: #E8F4E1;
+    border-left: 4px solid #9DC183;
     padding: 15px;
     margin-top: 10px;
     border-radius: 4px;
@@ -243,7 +243,7 @@ button:hover {
 }
 
 .highlight {
-    color: #4CAF50;
+    color: #9DC183;
     font-weight: bold;
 }
 
@@ -275,12 +275,12 @@ button:hover {
 }
 
 #points-list li:hover {
-    background-color: #f5f9ff;
+    background-color: #E8F4E1;
 }
 
 #points-list li::before {
     content: "•";
-    color: #3498db;
+    color: #9DC183;
     font-weight: bold;
     margin-right: 10px;
     font-size: 18px;
@@ -306,7 +306,7 @@ button:hover {
     gap: 5px;
     background: none;
     border: none;
-    color: #3498db;
+    color: #9DC183;
     cursor: pointer;
     padding: 5px 10px;
     font-size: 14px;
@@ -315,7 +315,7 @@ button:hover {
 }
 
 .back-button:hover {
-    background-color: #f0f8ff;
+    background-color: #E8F4E1;
 }
 
 #point-name {

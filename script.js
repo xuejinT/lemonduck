@@ -17,7 +17,7 @@ function initializeApp() {
             map: map,
             suppressMarkers: false,
             polylineOptions: {
-                strokeColor: '#3498db',
+                strokeColor: '#9DC183',
                 strokeWeight: 5
             }
         });
