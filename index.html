@@ -3,14 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Scenic Drive Navigator</title>
+    <title>Scenic Drive Navigator // RETRO EDITION</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="container">
         <header>
             <h1>Scenic Drive Navigator</h1>
-            <p>Discover beautiful routes for your next road trip</p>
+            <p>// Discover beautiful routes for your next road trip //</p>
         </header>
         
         <div class="search-container">
@@ -118,28 +121,43 @@
         
         function initMap() {
             try {
-                document.getElementById('map-status').innerHTML = '<p>Attempting to create map...</p>';
+                document.getElementById('map-status').innerHTML = '<p style="color: #00fff9;">Initializing map system...</p>';
                 
                 // Create a simple map centered on the US
                 map = new google.maps.Map(document.getElementById('map'), {
                     center: { lat: 37.0902, lng: -95.7129 },
-                    zoom: 4
+                    zoom: 4,
+                    styles: [
+                        { elementType: "geometry", stylers: [{ color: "#1a0533" }] },
+                        { elementType: "labels.text.stroke", stylers: [{ color: "#0d0221" }] },
+                        { elementType: "labels.text.fill", stylers: [{ color: "#b026ff" }] },
+                        { featureType: "road", elementType: "geometry", stylers: [{ color: "#38166a" }] },
+                        { featureType: "road", elementType: "geometry.stroke", stylers: [{ color: "#ff2d95" }] },
+                        { featureType: "road.highway", elementType: "geometry", stylers: [{ color: "#4a1a7a" }] },
+                        { featureType: "road.highway", elementType: "geometry.stroke", stylers: [{ color: "#ff2d95" }] },
+                        { featureType: "water", elementType: "geometry", stylers: [{ color: "#001133" }] },
+                        { featureType: "water", elementType: "labels.text.fill", stylers: [{ color: "#00fff9" }] },
+                        { featureType: "poi", elementType: "geometry", stylers: [{ color: "#1a0533" }] },
+                        { featureType: "poi", elementType: "labels.text.fill", stylers: [{ color: "#39ff14" }] },
+                        { featureType: "transit", elementType: "geometry", stylers: [{ color: "#1a0533" }] },
+                        { featureType: "administrative", elementType: "geometry.stroke", stylers: [{ color: "#b026ff" }] }
+                    ]
                 });
                 
-                document.getElementById('map-status').innerHTML = '<p style="color: #9DC183;">✓ Map created successfully!</p>';
+                document.getElementById('map-status').innerHTML = '<p style="color: #39ff14; text-shadow: 0 0 5px #39ff14;">► MAP LOADED SUCCESSFULLY</p>';
                 
                 // If map loads successfully, load the full application script
                 const script = document.createElement('script');
                 script.src = 'script.js';
                 document.body.appendChild(script);
             } catch (e) {
-                document.getElementById('map-status').innerHTML = '<p style="color: red;">✗ Error creating map: ' + e.message + '</p>';
+                document.getElementById('map-status').innerHTML = '<p style="color: #ff2d95; text-shadow: 0 0 5px #ff2d95;">✗ Error creating map: ' + e.message + '</p>';
                 console.error('Map initialization error:', e);
             }
         }
 
         function gm_authFailure() {
-            document.getElementById('map-status').innerHTML = '<p style="color: red;">✗ Google Maps API key authentication error</p>';
+            document.getElementById('map-status').innerHTML = '<p style="color: #ff2d95; text-shadow: 0 0 5px #ff2d95;">✗ Google Maps API key authentication error</p>';
         }
     </script>
 
